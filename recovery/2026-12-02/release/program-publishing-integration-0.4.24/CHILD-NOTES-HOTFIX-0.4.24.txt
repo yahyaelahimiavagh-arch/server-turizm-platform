@@ -1,0 +1,1 @@
+0.4.24 - Hub child accordion: remove duplicated inclusions; preserve multiline child notes. Safe in-place upgrade from 0.4.23. No changes to stored programs or Sync2. Do not deactivate/delete the installed plugin before replacement.
