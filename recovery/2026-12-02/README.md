@@ -20,3 +20,6 @@ The transfer date was entered as 3.1.2027 instead of 03.01.2027. The existing Sy
 
 ## Verification
 All 21 release source file Git blob hashes match the delivered local ZIP entries. Operator acceptance is based on the conversation; the live WordPress environment and sheet are not independently reverified here. Main remains unchanged.
+
+## Home sheet: İlk Varış (AR)
+A subsequent sheet-only configuration update adds manual Saudi destination ordering via Home!AR and the revised Home!K3 formula. AP/AQ remain reserved. See [configuration notes](google-sheets/README.md) and [exact formula](google-sheets/Home-K3-formula.txt). The plugin release source is unchanged; live Sync acceptance remains unverified.

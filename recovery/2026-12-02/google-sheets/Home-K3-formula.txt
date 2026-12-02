@@ -1,0 +1,48 @@
+=MAP(G3:G; H3:H; I3:I; J3:J; L3:L; AR3:AR;
+  LAMBDA(g; h; i; j; l; rota;
+    IF(g=""; "";
+      LET(
+        birlestir; TEXTJOIN("|"; TRUE; g; h; i; j);
+        tarihler; SPLIT(birlestir; "|");
+        sayi; IFERROR(COLUMNS(tarihler); 0);
+
+        IF(OR(sayi=3; sayi=4);
+          LET(
+            d_bas; INDEX(tarihler; 1; 1)*1;
+            d_bir; INDEX(tarihler; 1; sayi-2)*1;
+            d_iki; INDEX(tarihler; 1; sayi-1)*1;
+            d_uc; INDEX(tarihler; 1; sayi)*1;
+
+            toplamGece; d_uc-d_bas;
+            gece_1; d_iki-d_bir;
+            gece_2; d_uc-d_iki;
+
+            ilkSehir;
+              IF(TRIM(rota)="Medine"; "Medine";
+                IF(TRIM(rota)="Mekke"; "Mekke";
+                  IF(gece_1<gece_2; "Medine"; "Mekke")
+                )
+              );
+
+            ikinciSehir;
+              IF(ilkSehir="Medine"; "Mekke"; "Medine");
+
+            ulke; IF(l=""; "Başka Ülke"; l);
+
+            detay;
+              IF(sayi=4;
+                (d_bir-d_bas)&" Gece "&ulke&", ";
+                ""
+              )&
+              gece_1&" Gece "&ilkSehir&", "&
+              gece_2&" Gece "&ikinciSehir;
+
+            toplamGece&" Gece "&(toplamGece+1)&" Gün"&
+            CHAR(10)&detay
+          );
+          ""
+        )
+      )
+    )
+  )
+)
