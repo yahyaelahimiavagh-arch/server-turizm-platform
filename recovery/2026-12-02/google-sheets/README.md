@@ -14,7 +14,7 @@ Sheet-only change; no WordPress plugin or Apps Script modification.
 
 Preserve existing AP/AQ values. Do not insert columns before or between these positions, rename technical headers, regenerate UUIDs, or manually fill blank program IDs. Protect the technical columns while retaining the script runner's write access. Hide them if desired.
 
-The earlier attempt used AP and triggered the existing safety guard: `Sync hatası: Home AP/AQ teknik sütunları değişmiş.` The latest operator screenshot shows AP/AQ back in their expected positions and AR holding the route dropdown. The screenshot cannot establish that all original identifiers are intact; verify against version history if any uncertainty remains. The live sheet and subsequent Sync success have not been independently verified.
+The earlier attempt used AP and triggered the existing safety guard: `Sync hatası: Home AP/AQ teknik sütunları değişmiş.` The latest operator screenshot shows AP/AQ back in their expected positions and AR holding the route dropdown. The screenshot cannot establish that all original identifiers are intact; verify against version history if any uncertainty remains. The operator confirmed successful Sync on 2026-12-02. The live sheet and website have not been independently inspected.
 
 ## Formula and dropdown
 
